@@ -6,7 +6,7 @@ Jeu vidéo 2D d'action/plateforme développé en **langage C** avec la biblioth�
 
 ## Équipe Warriors
 
-- Moatez Mathlouthi
+- Moatez Mathlouthi 
 - Majd Ayedi
 - Anas Said
 - Rima Ardhaoui
